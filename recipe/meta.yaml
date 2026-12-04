@@ -1,6 +1,6 @@
 {% set name = "types-tqdm" %}
 {% set python_min = "3.10" %}
-{% set version = "4.70.0.20261201" %}
+{% set version = "4.70.0.20261204" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: bba4b918f969aa67943876a9c9af9c0fb24c4b61ddf1da515f82d84bcdf6fe74
+  sha256: 47a361193c5bfa04c1963e3432d3d0a61fe986f41945f79a509da0ce096b4b8e
 
 build:
   noarch: python
